@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+    output: "export",
 };
 
-export default nextConfig;
+// const nextConfig = {
+//   output: "export",
+// };
+
+module.exports = nextConfig;
